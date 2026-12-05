@@ -1,6 +1,6 @@
 # electerm-sync API js 封装
 
-[English](README.md) | [简体中文](README.cn.md) · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | [简体中文](README.cn.md)
 
 ## 安装
 
