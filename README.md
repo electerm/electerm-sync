@@ -1,6 +1,6 @@
 # electerm-sync API js wrapper
 
-[English](README.md) | [简体中文](README.cn.md)
+[English](README.md) | [简体中文](README.cn.md) · [Electerm documentation](https://docs.electerm.org)
 
 ## Installation
 
